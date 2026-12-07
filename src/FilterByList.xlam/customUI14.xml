@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui">
+  <ribbon><tabs>
+    <tab id="FilterByListTab" label="Filter by List">
+      <group id="FilterByListGroup" label="List Filter">
+        <button id="FilterByListButton" imageMso="Filter" size="large"
+          label="Filter by List" screentip="Filter by List"
+          supertip="Paste multiple values to filter the selected Excel column."
+          onAction="FilterByList_R"/>
+      </group>
+    </tab>
+  </tabs></ribbon>
+</customUI>
